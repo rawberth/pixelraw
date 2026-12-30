@@ -1,0 +1,41 @@
+{
+  "colors": {
+    "_boost": "F47FFF",
+    "_lichs": "1ABC9C",
+    "_nomad": "FFA31E",
+    "_rdogg": "F8D693",
+    "blue": "347AB2",
+    "cyan": "00FFFF",
+    "duck": "9BE6F9",
+    "grass": "93CB56",
+    "green": "00FF9D",
+    "grey": "96989D",
+    "pink": "FF00CC",
+    "tree": "2ECC71",
+    "orange": "FC4C02"
+  },
+  "rawberth": [
+    "_boost",
+    "_lichs",
+    "_nomad",
+    "_rdogg",
+    "blue",
+    "cyan",
+    "duck",
+    "grass",
+    "green",
+    "grey",
+    "pink",
+    "tree"
+  ],
+  "halloween": [
+    "duck",
+    "green",
+    "orange",
+    "pink"
+  ],
+  "christmas": [
+    "duck",
+    "pink"
+  ]
+}

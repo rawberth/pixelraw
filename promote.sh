@@ -82,6 +82,9 @@ promote 'emojis/friends/WaveWalkerGaming/emblem.png'
 promote 'emojis/friends/WaveWalkerGaming/profile.png'
 
 # Remade emojis.
+promote 'emojis/remade/bananadance.gif'
+promote 'emojis/remade/bananadance/magenta.gif'
+promote 'emojis/remade/bananadance/newdawn.gif'
 promote 'emojis/remade/booster.png'
 promote 'emojis/remade/gamersoutreach.png'
 promote 'emojis/remade/heart.png'

@@ -16,9 +16,12 @@ promote 'rawberth/profiles/magenta.png'
 
 # Curated emojis.
 promote 'emojis/curate/invite.png'
+promote 'emojis/curate/kick.png'
 promote 'emojis/curate/mcceoteam.png'
 promote 'emojis/curate/newdawnsign.gif'
+promote 'emojis/curate/rawnimate.gif'
 promote 'emojis/curate/restinpeace.png'
+promote 'emojis/curate/shenanigans.gif'
 promote 'emojis/curate/thankyou.png'
 
 # Friends’ emblems and matching profiles.
